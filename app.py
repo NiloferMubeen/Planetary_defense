@@ -169,7 +169,8 @@ with st.sidebar:
             "globe"
         ],
         default_index=0,
-        orientation="vertical"
+        orientation="vertical",
+        key="main_nav"
     )
 
 
