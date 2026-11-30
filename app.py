@@ -785,7 +785,8 @@ if selected_page == "PHA Classification":
 
         neo = st.selectbox(
             "Near-Earth Object (NEO)",
-            ["N", "Y"]
+            ["N", "Y"],
+            key="neo_select_predict"
         )
 
         H = st.number_input(
@@ -884,7 +885,8 @@ if selected_page == "PHA Classification":
 
         asteroid_class = st.selectbox(
             "Asteroid Class",
-            list(ohe.categories_[0])
+            list(ohe.categories_[0]),
+            key="neo_asteroid_predict"
         )
 
     # ----------------------------------------------
@@ -1082,17 +1084,20 @@ elif selected_page == "Diameter Prediction":
 
         neo = st.selectbox(
             "Near-Earth Object (NEO)",
-            ["N", "Y"]
+            ["N", "Y"],
+            key="neo_select_predict2",
         )
 
         pha = st.selectbox(
             "Potentially Hazardous Asteroid (PHA)",
-            ["N", "Y"]
+            ["N", "Y"],
+            key="neo_select_hazard",
         )
 
         asteroid_class = st.selectbox(
             "Asteroid Class",
-            list(ohe.categories_[0])
+            list(ohe.categories_[0]),
+            key="neo_select_asteroid",
         )
 
     # ----------------------------------------------
