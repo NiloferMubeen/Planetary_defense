@@ -791,96 +791,114 @@ if selected_page == "PHA Classification":
 
         H = st.number_input(
             "Absolute Magnitude (H)",
-            value=20.0
+            value=20.0,
+            key = '1'
         )
 
         epoch = st.number_input(
             "Epoch",
-            value=2459000.0
+            value=2459000.0,
+            key = '2'
         )
 
         epoch_mjd = st.number_input(
             "Epoch MJD",
-            value=59000.0
+            value=59000.0,
+            key = '3'
         )
 
         epoch_cal = st.text_input(
             "Epoch Calendar",
-            value="2020-05-31"
+            value="2020-05-31",
+            key = '4'
         )
 
         e = st.number_input(
             "Eccentricity (e)",
-            value=0.1
+            value=0.1,
+            key = '5'
         )
 
         a = st.number_input(
             "Semi-major Axis (a)",
-            value=1.5
+            value=1.5,
+            key = '6'
         )
 
     with col2:
 
         i = st.number_input(
             "Inclination (i)",
-            value=5.0
+            value=5.0,
+            key = '7'
         )
 
         om = st.number_input(
             "Longitude of Ascending Node (om)",
-            value=100.0
+            value=100.0,
+            key = '8'
         )
 
         w = st.number_input(
             "Argument of Perihelion (w)",
-            value=150.0
+            value=150.0,
+            key = '9'
         )
 
         ma = st.number_input(
             "Mean Anomaly (ma)",
-            value=50.0
+            value=50.0,
+            key = '10'
         )
 
         ad = st.number_input(
             "Aphelion Distance (ad)",
-            value=2.0
+            value=2.0,
+            key = '11'
         )
 
         n = st.number_input(
             "Mean Motion (n)",
-            value=0.5
+            value=0.5,
+            key = '12'
         )
 
         tp = st.number_input(
             "Time of Perihelion (tp)",
-            value=2459000.0
+            value=2459000.0,
+            key = '13'
         )
 
     with col3:
 
         tp_cal = st.text_input(
             "Perihelion Calendar",
-            value="2020-06-01"
+            value="2020-06-01",
+            key = '14'
         )
 
         per = st.number_input(
             "Orbital Period (per)",
-            value=500.0
+            value=500.0,
+            key = '15'
         )
 
         per_y = st.number_input(
             "Orbital Period (years)",
-            value=1.37
+            value=1.37,
+            key = '16'
         )
 
         moid_ld = st.number_input(
             "Minimum Orbit Intersection Distance",
-            value=10.0
+            value=10.0,
+            key = '17'
         )
 
         rms = st.number_input(
             "RMS",
-            value=0.5
+            value=0.5,
+            key = '18'
         )
 
         asteroid_class = st.selectbox(
@@ -984,102 +1002,121 @@ elif selected_page == "Diameter Prediction":
 
         H = st.number_input(
             "Absolute Magnitude (H)",
-            value=20.0
+            value=20.0,
+            key = '20'
         )
 
         albedo = st.number_input(
             "Albedo",
             value=0.15,
-            min_value=0.0
+            min_value=0.0,
+            key ='21'
         )
 
         epoch = st.number_input(
             "Epoch",
-            value=2459000.0
+            value=2459000.0,
+            key = '22'
         )
 
         epoch_mjd = st.number_input(
             "Epoch MJD",
-            value=59000.0
+            value=59000.0,
+            key = '23'
         )
 
         epoch_cal = st.text_input(
             "Epoch Calendar",
-            value="2020-05-31"
+            value="2020-05-31",
+            key = '24'
         )
 
         e = st.number_input(
             "Eccentricity (e)",
-            value=0.1
+            value=0.1,
+            key ='25'
         )
 
         a = st.number_input(
             "Semi-major Axis (a)",
-            value=1.5
+            value=1.5,
+            key = '26'
         )
 
     with col2:
 
         i = st.number_input(
             "Inclination (i)",
-            value=5.0
+            value=5.0,
+            key = '27'
         )
 
         om = st.number_input(
             "Longitude of Ascending Node (om)",
-            value=100.0
+            value=100.0,
+            key = '28'
         )
 
         w = st.number_input(
             "Argument of Perihelion (w)",
-            value=150.0
+            value=150.0,
+            key = '29'
         )
 
         ma = st.number_input(
             "Mean Anomaly (ma)",
-            value=50.0
+            value=50.0,
+            key = '30'
         )
 
         ad = st.number_input(
             "Aphelion Distance (ad)",
-            value=2.0
+            value=2.0,
+            key = '31'
         )
 
         n = st.number_input(
             "Mean Motion (n)",
-            value=0.5
+            value=0.5,
+            key = '32'
         )
 
         tp = st.number_input(
             "Time of Perihelion (tp)",
-            value=2459000.0
+            value=2459000.0,
+            key ='33'
         )
 
     with col3:
 
         tp_cal = st.text_input(
             "Perihelion Calendar",
-            value="2020-06-01"
+            value="2020-06-01",
+            key = '34'
         )
 
         per = st.number_input(
             "Orbital Period (per)",
-            value=500.0
+            value=500.0,
+            key = '35'
         )
 
         per_y = st.number_input(
             "Orbital Period (years)",
-            value=1.37
+            value=1.37,
+            key = '36'
         )
 
         moid_ld = st.number_input(
             "Minimum Orbit Intersection Distance",
-            value=10.0
+            value=10.0,
+            key = '37'
         )
 
         rms = st.number_input(
             "RMS",
-            value=0.5
+            value=0.5,
+            key = '38'
         )
 
         neo = st.selectbox(
